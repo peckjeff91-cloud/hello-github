@@ -1,0 +1,10 @@
+# Dependency directories
+venv/
+__pycache__/
+
+# Compiled files
+*.pyc
+*.pyd
+
+# Environment variables
+.env
